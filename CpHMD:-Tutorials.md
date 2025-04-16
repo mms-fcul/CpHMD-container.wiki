@@ -1,3 +1,3 @@
 ......
 
-[How to prepare your system](System Preparation)
+[[How to prepare your system|System Preparation]]
