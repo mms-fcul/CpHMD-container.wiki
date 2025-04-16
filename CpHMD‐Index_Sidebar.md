@@ -1,7 +1,7 @@
 ## **Wiki Index Guide**
-* [Home][home]
+* [Home|home]
 
 <details>
  <summary>[[CpHMD: Tutorials|CpHMD: Tutorials]]</summary>
-    <p>[[System Preparation|System Preparation]]</p>
+    -[[System Preparation|System Preparation]]
 </details>
