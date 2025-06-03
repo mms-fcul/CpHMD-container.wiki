@@ -6,7 +6,8 @@
 
 # CpHMD: Tutorials
 * [[System Preparation|System Preparation]]
-    * [[Protein in Solution|Protein in Solution]]
+  1. [Getting CpHMD container](https://github.com/mms-fcul/CpHMD-container/wiki/System-Preparation#1-getting-the-cphmd-container-into-your-running-directory)
+  2. [[Protein in Solution|Protein in Solution]]
     * [[Protein w/ solute in FF|Protein w/ solute in FF]]
     * [[Protein w/ solute as include|Protein w/ solute as include]]
     * [[Protein with Membrane|Protein with Membrane]]
