@@ -18,4 +18,5 @@ singularity run --app pdb2cphmd CpHMD.sif [-h for help] -p <pdb file> \
 -r  <residue names to change for CpHMD - ASP GLU HIS, etc>
 ```
 
+This bash script will run over your starting pdb structure and 
 
