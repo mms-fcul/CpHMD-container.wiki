@@ -2,10 +2,10 @@
 
 In this tutorial, we will learn the steps to prepare a CpHMD simulation using a peptide in a membrane system. We will be using the CHARMM36m force field in our simulations of a glu pentapeptide system, with its termini capped, in a POPC/POPG mixture membrane. 
 
-This tutorial assumes you are already in possession of a protein pdb and a pdb with the membrane system hydrated (obtained from CHARMM-GUI). 
+This tutorial assumes you are already in possession of a file with the protein structure (typically a pdb) and a file with the membrane system hydrated (obtained from CHARMM-GUI). In this tutorial, we assume the membrane lipids are not included in the force field but as external .itp, therefore, they will be treated as includes in the topology file.  
 
 
-We discuss 3 main topics in this tutorial: 
+<u>**We discuss 3 main topics in this tutorial: **</u>
 1. [System building, minimization, and initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#system-building-minimization-and-initialization)
 
    1.1 [Getting CpHMD container](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane/getting-the-cphmd-container-into-your-running-directory)
@@ -53,9 +53,29 @@ Additionally the script will copy the chosen force field from the container into
 >
 >To add a custom residue/molecule to the CpHMD simulation, one must implement that residue block into the force field created from the pdb2cphmd app. 
 
-
-
 #### &emsp; ii. Generating a peptide topology with pdb2gmx.
+
+Having a corrected pdb file of our peptide, we need to build the topology of our molecule for further use. Since the container already carries GROMACS 2024.3, the user can use the container to call the pdb2gmx command. 
+
+
+```
+singularity exec --bind <your home directory> CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p out.top -o out.gro -ignh -renum -ter
+
+```
+
+The program will ask you to select the force field to be used, ***which should be the first option (1)*** since the CpHMD compatible FF is present in the folder. Alternatively, you could provide the force field to use with the -ff command, giving the specific force field folder name, G54a7pH for GROMOS, CHARMM36pH for CHARMM36, and Amber14SBpH for AMBER.
+
+Then you will select both the <u>water type</u> and the <u>termini</u> of your system. 
+
+
+>[!Important]
+>If your protein system has uncapped termini you need to take note of what option to give on the termini construction.
+>
+>If protein termini are ***uncapped***: 
+>    When pdb2gmx asks for the termini residue you should select the option <u>CpH+(3) for the N-termini</u> and <u>CpH-(4) for the C-termini</u>.
+>
+>If the protein termini are ***capped***:
+>    You won't need to treat these residues, hence when asked for the termini construction select <u>None</u>.
 
 
 --------------------------------------------
