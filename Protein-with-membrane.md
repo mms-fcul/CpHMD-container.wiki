@@ -105,21 +105,29 @@ After draging the peptide into the membrane system box, in the water phase, you 
 
 To complete the topology of the peptide obtained in the [Peptide Preparation](), we will need to add the information of the membrane. 
 
-First the lipid itps should be included in the topology:
+First, the lipid itps should be included in the topology:
 ```
 #include "./CHARMM36pH.ff/.itp"  
 ```
 
-Secondly the correct number of molecules of each type in your structure file needs to be corrected in the [ molecules ] section at the end of the topology.
+Secondly, the correct number of molecules of each type in your structure file needs to be corrected in the [ molecules ] section at the end of the topology.
 
 --------------------------------------------
-### &emsp; <u>Minimization and Initialization</u>
+### &emsp; <u>Minimization and Initialization preparation</u>
 
 #### 1. Building the system index file.
 
 > [!WARNING]
-> -- warning that index needs to have Protein with all the solute in it (Protein, membrane, drug, molecule, etc) --
+> The index of your system needs to have certain group names for CpHMD to work. These will be described below.
 
+Since the Poisson-Boltzmann/Monte Carlo cycle of the CpHMD methodology requires a whole system, without PBC artifacts, it is crucial to provide an index with the following groups: 
+
+- Protein - This group should only have the molecules of the solute, which will be given to the PB/MC calculation, in this case its only the peptide and membrane.
+
+The next 3 groups are mainly used to ensure a correct centering of the membrane in the system box when passing to PB/MC.
+- Onetail - This group is only 1 atom, being the last carbon of one of the acyl chains of a single lipid
+- Monotail - This group includes all terminal carbons of one of the lipid acyl chains. 
+- Bitail - Finally, this group includes all terminal carbons of both the lipid acyl chains.
 
 
 # 2. CpHMD settings and starting your simulation! 
