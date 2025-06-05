@@ -60,7 +60,6 @@ Having a corrected pdb file of our peptide, we need to build the topology of our
 
 ```
 singularity exec --bind <your current directory> CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p out.top -o out.gro -ignh -renum -ter
-
 ```
 
 The program will ask you to select the force field to be used, ***which should be the first option (1)*** since the CpHMD compatible FF is present in the folder. Alternatively, you could provide the force field to use with the -ff command, giving the specific force field folder name, G54a7pH for GROMOS, CHARMM36pH for CHARMM36, and Amber14SBpH for AMBER.
@@ -81,7 +80,7 @@ Then you will select both the <u>water type</u> and the <u>termini</u> of your s
 --------------------------------------------
 ### &emsp; <u>Membrane Preparation</u>
 
-
+Completing the preparation of the peptide, we now need to treat 
 
 --------------------------------------------
 ### &emsp; <u>Minimization and Initialization</u>
