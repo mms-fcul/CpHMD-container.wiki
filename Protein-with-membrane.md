@@ -1,6 +1,6 @@
 # Preparing a CpHMD system of a peptide and membrane. 
 
-In this tutorial, we will learn the steps to prepare a CpHMD simulation using a peptide in a membrane system. We will be using the CHARMM36m force field in our simulations of a glu pentapeptide system in a POPC/POPG mixture membrane. 
+In this tutorial, we will learn the steps to prepare a CpHMD simulation using a peptide in a membrane system. We will be using the CHARMM36m force field in our simulations of a glu pentapeptide system, with its termini capped, in a POPC/POPG mixture membrane. 
 
 This tutorial assumes you are already in possession of a protein pdb and a pdb with the membrane system hydrated (obtained from CHARMM-GUI). 
 
@@ -12,14 +12,19 @@ We discuss 3 main topics in this tutorial:
 
 
 # System building, minimization, and initialization. 
-### 1. Getting the CpHMD container into your running directory
+
+### &emsp; <u>Getting the CpHMD container into your running directory</u>
 
 The first step of the CpHMD workflow is naturally getting the container from the git into your home. The CpHMD container is disseminated in the form of github releases. As such, you either download the container from [Download link](https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif) or by doing:
 ```
 wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif
 ``` 
 
-### 2. Preparing your pdb file to be compliant with CpHMD nomenclature.
+### &emsp; Peptide Preparation
+
+#### Preparing your peptide pdb file to be compliant with CpHMD nomenclature.
+> [!WARNING]
+>This preparation assumes the protein has both termini capped. If the termini are uncapped an extra step is required on the c-termini making sure only one Oxygen is present with the name "O". All O2;OXT;OT2 and alike need to be removed for the success of the treatment.
 
 Since CpHMD has its own version of titratable amino acids, it is required to adjust your starting pdb file with the correct naming. 
 This is mainly due to CpHMD including tautomers for each state of the titratable amino acids, in example, an aspartic acid instead of being called ASP as regular force fields, it retains the first two letters and the third is the tautomer numbering, making the array AS0, AS1, AS2, AS3 and AS4. There are 4 different states with positions to protonate a carboxylic acid (AS0-3) and one state with no protonation (AS4). 
@@ -32,7 +37,8 @@ singularity run --app pdb2cphmd CpHMD.sif [-h for help] -p <pdb file> \
 -r  <residue names to change for CpHMD - ASP GLU HIS, etc>
 ```
 
-This bash script will run over your starting pdb structure and 
+This bash script will run over your starting pdb structure and change the given amino acid names into their CpHMD compatible forms. This script will output a file named after your initial file with the suffix "_CpHMD.pdb". 
+
 
 # CpHMD setup and simulation 
 
