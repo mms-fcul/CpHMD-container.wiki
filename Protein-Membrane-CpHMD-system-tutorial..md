@@ -15,5 +15,5 @@ In this tutorial, we assume the membrane lipids are not included in the force fi
   2. [Peptide Preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#-peptide-preparation)
   3. [Membrane Preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#-membrane-preparation)
 
-[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]
-<div align="right";>[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Getting-CpHMD-container]]</div>
+<div><span align="center">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]</span><span align="right";>[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Getting-CpHMD-container]]</span>
+</div>
