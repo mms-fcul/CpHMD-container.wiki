@@ -95,7 +95,8 @@ After draging the peptide into the membrane system box, in the water phase, you 
 >[!Note]
 > If you don't have a GROMACS compilation in your system, you can convert the pdb to gro with the container with:
 > ``` singularity run --bind <current directory> CpHMD.sif gmx editconf -f <pdb complete file>.pdb -o <output complete gro>.gro -resnr 1 ```
-#### &emsp; I. Completing the peptide topology with membrane information
+
+#### &emsp; II. Completing the peptide topology with membrane information
 
 >[!warning]
 > Currently CpHMD only supports 3 letter code residues. Hence, lipids who typically have 4 letter codes need to have their residue name changed on the .itp file to comply with the 3 letter code
