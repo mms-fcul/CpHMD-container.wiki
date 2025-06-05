@@ -20,11 +20,12 @@ The first step of the CpHMD workflow is naturally getting the container from the
 wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif
 ``` 
 
-### &emsp; Peptide Preparation
+### &emsp; <u>Peptide Preparation</u>
 
-#### Preparing your peptide pdb file to be compliant with CpHMD nomenclature.
+#### 1. Preparing your peptide pdb file to be compliant with CpHMD nomenclature.
+
 > [!WARNING]
->This preparation assumes the protein has both termini capped. If the termini are uncapped an extra step is required on the c-termini making sure only one Oxygen is present with the name "O". All O2;OXT;OT2 and alike need to be removed for the success of the treatment.
+>This preparation assumes the protein has both termini capped. If the termini are uncapped an extra step is required on the **c-termini**, making sure only one Oxygen is present with the name "O". All O2;OXT;OT2 and alike need to be removed for the success of the treatment.
 
 Since CpHMD has its own version of titratable amino acids, it is required to adjust your starting pdb file with the correct naming. 
 This is mainly due to CpHMD including tautomers for each state of the titratable amino acids, in example, an aspartic acid instead of being called ASP as regular force fields, it retains the first two letters and the third is the tautomer numbering, making the array AS0, AS1, AS2, AS3 and AS4. There are 4 different states with positions to protonate a carboxylic acid (AS0-3) and one state with no protonation (AS4). 
@@ -37,7 +38,33 @@ singularity run --app pdb2cphmd CpHMD.sif [-h for help] -p <pdb file> \
 -r  <residue names to change for CpHMD - ASP GLU HIS, etc>
 ```
 
-This bash script will run over your starting pdb structure and change the given amino acid names into their CpHMD compatible forms. This script will output a file named after your initial file with the suffix "_CpHMD.pdb". 
+This bash script will run over your starting pdb structure and change the given amino acid names into their CpHMD compatible forms. This script will **output a file named after your initial file with the suffix "_CpHMD.pdb".** 
+
+Additionally the script will copy the chosen force field from the container into your base directory. This will enable the future treatment of the molecules with the CpHMD compatible force field. 
+
+>[!Note]
+> Any user modified/created residue on the pdb, will not be present in the force field. 
+>
+>To add a custom residue/molecule to the CpHMD simulation, one must implement that residue block into the force field created from the pdb2cphmd app. 
+
+
+
+#### 2. Generating a peptide topology with pdb2gmx.
+
+
+
+### &emsp; <u>Membrane Preparation</u>
+
+
+
+
+### &emsp; <u>Minimization and Initialization</u>
+
+#### 1. Building the system index file.
+
+> [!WARNING]
+> -- warning that index needs to have Protein with all the solute in it (Protein, membrane, drug, molecule, etc) --
+
 
 
 # CpHMD setup and simulation 
