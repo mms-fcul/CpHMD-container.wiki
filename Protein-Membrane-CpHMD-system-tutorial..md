@@ -17,7 +17,6 @@ In this tutorial, we assume the membrane lipids are not included in the force fi
 
 
 [[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]
-<style>body {text-align: right}</style>
 [[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Getting-CpHMD-container
 
 
