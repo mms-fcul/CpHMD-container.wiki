@@ -8,3 +8,5 @@ This tutorial assumes you are already in possession of a file with the protein s
 2. [Peptide Preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#-peptide-preparation)
 3. [Membrane Preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#-membrane-preparation)
 
+[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]
+<div align="right";>[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Getting-CpHMD-container]]</div>
