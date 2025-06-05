@@ -9,14 +9,14 @@ We discuss 3 main topics in this tutorial:
 
 
 # System building, minimization, and initialization. 
-##  1. Getting the CpHMD container into your running directory
+### 1. Getting the CpHMD container into your running directory
 
 The first step of the CpHMD workflow is naturally getting the container from the git into your home. The CpHMD container is disseminated in the form of github releases. As such, you either download the container from [Download link](https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif) or by doing:
 ```
 wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif
 ``` 
 
-## 2. Preparing your pdb file to be compliant with CpHMD nomenclature.
+### 2. Preparing your pdb file to be compliant with CpHMD nomenclature.
 
 Since CpHMD has its own version of titratable amino acids, it is required to adjust your starting pdb file with the correct naming. 
 This is mainly due to CpHMD including tautomers for each state of the titratable amino acids, in example, an aspartic acid instead of being called ASP as regular force fields, it retains the first two letters and the third is the tautomer numbering, making the array AS0, AS1, AS2, AS3 and AS4. There are 4 different states with positions to protonate a carboxylic acid (AS0-3) and one state with no protonation (AS4). 
