@@ -80,7 +80,36 @@ Then you will select both the <u>water type</u> and the <u>termini</u> of your s
 --------------------------------------------
 ### &emsp; <u>Membrane Preparation</u>
 
-Completing the preparation of the peptide, we now need to treat 
+For the membrane preparation you will need to have: 
+- pdb/gro file with hydrated membrane
+- topology of that membrane
+- itp files with the parameters for the lipids.
+
+#### &emsp; I. Adding the peptide structure to the membrane system
+
+This step consists on adding the peptide obtained in the Peptide Preparation step into the hydrated membrane system. 
+To do so you need to open both the peptide gro file from the pdb2gmx and the membrane system in your preferred molecular viewing software (pymol, VMD, etc).
+
+After draging the peptide into the membrane system box, in the water phase, you should save the complete structure as a new file and then reconvert it back into gro. This will be the gro to be used for the minimization and initialization of the system.
+
+>[!Note]
+> If you don't have a GROMACS compilation in your system, you can convert the pdb to gro with the container with:
+> ``` singularity run --bind <current directory> CpHMD.sif gmx editconf -f <pdb complete file>.pdb -o <output complete gro>.gro -resnr 1 ```
+#### &emsp; I. Completing the peptide topology with membrane information
+
+>[!warning]
+> Currently CpHMD only supports 3 letter code residues. Hence, lipids who typically have 4 letter codes need to have their residue name changed on the .itp file to comply with the 3 letter code
+>
+> This also needs to be changed on the structure file obtained in the previous step, editing the 4 letter lipid name to the chosen 3 letter name
+
+To complete the topology of the peptide obtained in the [Peptide Preparation](), we will need to add the information of the membrane. 
+
+First the lipid itps should be included in the topology:
+```
+#include "./CHARMM36pH.ff/.itp"  
+```
+
+Secondly the correct number of molecules of each type in your structure file needs to be corrected in the [ molecules ] section at the end of the topology.
 
 --------------------------------------------
 ### &emsp; <u>Minimization and Initialization</u>
