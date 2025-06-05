@@ -11,7 +11,7 @@ We discuss 3 main topics in this tutorial:
 3. [CpHMD analysis](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#cphmd-analysis)
 
 
-# System building, minimization, and initialization. 
+# 1. System building, minimization, and initialization. 
 
 ### &emsp; <u>Getting the CpHMD container into your running directory</u>
 
@@ -19,10 +19,10 @@ The first step of the CpHMD workflow is naturally getting the container from the
 ```
 wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif
 ``` 
-
+--------------------------------------------
 ### &emsp; <u>Peptide Preparation</u>
 
-#### 1. Preparing your peptide pdb file to be compliant with CpHMD nomenclature.
+#### &emsp; i. Preparing your peptide pdb file to be compliant with CpHMD nomenclature.
 
 > [!WARNING]
 >This preparation assumes the protein has both termini capped. If the termini are uncapped an extra step is required on the **c-termini**, making sure only one Oxygen is present with the name "O". All O2;OXT;OT2 and alike need to be removed for the success of the treatment.
@@ -49,15 +49,15 @@ Additionally the script will copy the chosen force field from the container into
 
 
 
-#### 2. Generating a peptide topology with pdb2gmx.
+#### &emsp; ii. Generating a peptide topology with pdb2gmx.
 
 
-
+--------------------------------------------
 ### &emsp; <u>Membrane Preparation</u>
 
 
 
-
+--------------------------------------------
 ### &emsp; <u>Minimization and Initialization</u>
 
 #### 1. Building the system index file.
@@ -67,6 +67,6 @@ Additionally the script will copy the chosen force field from the container into
 
 
 
-# CpHMD setup and simulation 
+# 2. CpHMD settings and starting your simulation! 
 
-# CpHMD analysis 
+# 3. CpHMD result analysis 
