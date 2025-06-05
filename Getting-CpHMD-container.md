@@ -3,3 +3,7 @@ The first step of the CpHMD workflow is naturally getting the container from the
 ```
 wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif
 ```
+
+
+[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Preparing-a-CpHMD-system-of-a-peptide-and-membrane.]]
+<div align="right";>[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Peptide-Preparation]]</div>
