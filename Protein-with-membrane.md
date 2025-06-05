@@ -59,7 +59,7 @@ Having a corrected pdb file of our peptide, we need to build the topology of our
 
 
 ```
-singularity exec --bind <your home directory> CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p out.top -o out.gro -ignh -renum -ter
+singularity exec --bind <your current directory> CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p out.top -o out.gro -ignh -renum -ter
 
 ```
 
