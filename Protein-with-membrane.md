@@ -90,7 +90,7 @@ For the membrane preparation you will need to have:
 This step consists on adding the peptide obtained in the Peptide Preparation step into the hydrated membrane system. 
 To do so you need to open both the peptide gro file from the pdb2gmx and the membrane system in your preferred molecular viewing software (pymol, VMD, etc).
 
-After draging the peptide into the membrane system box, in the water phase, you should save the complete structure as a new file and then reconvert it back into gro. This will be the gro to be used for the minimization and initialization of the system.
+After dragging the peptide into the membrane system box, in the water phase, you should save the complete structure as a new file and then reconvert it back into gro. This will be the gro to be used for the minimization and initialization of the system.
 
 >[!Note]
 > If you don't have a GROMACS compilation in your system, you can convert the pdb to gro with the container with:
@@ -129,6 +129,22 @@ The next 3 groups are mainly used to ensure a correct centering of the membrane 
 - Monotail - This group includes all terminal carbons of one of the lipid acyl chains. 
 - Bitail - Finally, this group includes all terminal carbons of both the lipid acyl chains.
 
+
+#### 2. Running minimization and initialization
+
+The following step is to run a minimization of the system followed by an initialization. We will not delve too deep on these steps since those should be accounted for in a regular MD tutorial. 
+
+In case the user does not have a GROMACS compilation, the one provided in the container can be used with: 
+
+```
+for CPU:
+
+singularity run --bind <current directory> CpHMD.sif gmx grompp|mdrun (etc) 
+
+for GPU:
+
+singularity run --nv --bind <current directory> CpHMD.sif gmx grompp|mdrun (etc)
+```
 
 # 2. CpHMD settings and starting your simulation! 
 
