@@ -7,6 +7,12 @@ This tutorial assumes you are already in possession of a protein pdb and a pdb w
 
 We discuss 3 main topics in this tutorial: 
 1. [System building, minimization, and initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#system-building-minimization-and-initialization)
+
+   1.1 [Getting CpHMD container](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane/_edit#-getting-the-cphmd-container-into-your-running-directory)
+
+   1.2 [Peptide Preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane/getting-the-cphmd-container-into-your-running-directory)
+
+   1.2 [Prepare Peptide](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane/_edit#-getting-the-cphmd-container-into-your-running-directory)
 2. [CpHMD setup and simulation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#cphmd-setup-and-simulation)
 3. [CpHMD analysis](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#cphmd-analysis)
 
