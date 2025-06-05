@@ -1,6 +1,9 @@
 # Preparing a CpHMD system of a peptide and membrane. 
 
-In this tutorial, we will learn the steps to prepare a CpHMD simulation using a peptide in a membrane system. We will be using the CHARMM force field in our simulations of a glu pentapeptide system in a POPC/POPG mixture membrane. 
+In this tutorial, we will learn the steps to prepare a CpHMD simulation using a peptide in a membrane system. We will be using the CHARMM36m force field in our simulations of a glu pentapeptide system in a POPC/POPG mixture membrane. 
+
+This tutorial assumes you are already in possession of a protein pdb and a pdb with the membrane system hydrated (obtained from CHARMM-GUI). 
+
 
 We discuss 3 main topics in this tutorial: 
 1. [System building, minimization, and initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#system-building-minimization-and-initialization)
