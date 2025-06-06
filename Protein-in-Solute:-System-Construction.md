@@ -40,5 +40,5 @@ singularity exec CpHMD.sif gmx solvate -cp HEWL_box.gro  -cs spc216.gro -o HEWL_
 With this step, you now have your structure system complete. For a correct CpHMD usage, the next step will be the construction of the index file.
 
 --------------------------------------------
-<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-System-Construction]]
+<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation]]
 <div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation]]</div>
