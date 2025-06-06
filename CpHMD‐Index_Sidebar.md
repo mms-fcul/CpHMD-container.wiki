@@ -9,7 +9,7 @@
  <summary><h3>CpHMD: Tutorials</h3></summary>
 
 1. [[Preparing a Protein in Solution|Protein in Solution]]
-2. [[Preparing a Protein with membrane|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane.]]
+2. [[Preparing a Protein with membrane|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane]]
 3. [[preparing a Protein w/ Solute in FF|Protein w/ Solute in FF]]
 4. [[Protein w/ solute as include|Protein w/ solute as include]]
 ### General Information ###
