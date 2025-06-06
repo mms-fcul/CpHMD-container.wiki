@@ -7,25 +7,25 @@ The system used for this tutorial will be the hen egg lysozyme (HEWL) with the P
    1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation)
    2. [System construction](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-System-Construction)
    3. [Index creation, Minimization and Initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation,-Minimization,-and-Initialization)
-2. CpHMD settings and simulation
+2. [CpHMD settings editing](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-settings)
+3. [CpHMD simulation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-simulation)
 3. CpHMD Analysis
 
 
-Super advanced cheat sheet
- First section
-1. Get and clean pdb (remove ctermini) 
-2. Pdb2cphmd
-3. Gmx pdb2gmx
+## Super advanced cheat sheet to run 
+-first section
+1. Get and clean pdb
+2. pdb2cphmd | singularity run --app pdb2cphmd CpHMD.sif -p <protein>.pdb -f <force-field> -r <residues to titrate>
+3. Gmx pdb2gmx  | singularity exec CpHMD.sif gmx pdb2gmx -f ./<protein>_CpHMD.pdb -p <protein>.top -o <protein>.gro -ignh -renum -ter
 4. Gmx editconf (build box)
-5. Gmx solvate
-6. Gmx genion
-7. Gmx Make_ndx
+5. Gmx solvate (solvate box)
+7. Gmx Make_ndx | singularity exec CpHMD.sif gmx make_ndx -f <protein>_solv.gro -o index.ndx
 8. Minim + init
 
-2nd section
-9. Cphmd settings prep
+- second section
+9. Cphmd settings preparation
 10. Make sites test
-11. Run_cphmd
+11. run CpHMD | singularity exec --nv --bind $HOME CpHMD.sif /CpHMD/scripts/CpHMD.sh CpHMD-basic.settings
 12. Analysis
 
 <img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]
