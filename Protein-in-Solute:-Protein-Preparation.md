@@ -35,7 +35,7 @@ in this tutorial we used:
 singularity run --app pdb2cphmd CpHMD.sif -p HEWL.pdb -f GROMOS -r ASP GLU LYS TYR HIS
 ```
 
-This bash script will run over your starting pdb structure and change the given amino acid names into their CpHMD compatible forms. This script will output a file named after your initial file with the suffix "_CpHMD.pdb".
+This bash script will run over your starting pdb structure and change the given amino acid names into their CpHMD compatible form. This script will output a file named after your initial file with the suffix "_CpHMD.pdb".
 
 Additionally, the script will copy the chosen force field from the container into your base directory. This will enable the future treatment of the molecules with the CpHMD compatible force field.
 
