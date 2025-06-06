@@ -23,7 +23,7 @@ Then you will select both the water type and the termini of your system.
 >
 >If the protein termini are capped: You won't need to treat these residues, hence when asked for the termini construction select None.
 
-## 2. Generating the system box and solvating in.
+## 2. Generating the system box and solvating it.
 
 You are now in possession of the topology and structure.gro of your system, however it is still missing its system box and water molecules to solvate it. 
 The steps to complete this process are as any other MD system preparation:
