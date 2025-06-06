@@ -9,7 +9,7 @@ singularity exec CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p <output-name>
 
 Used in the tutorial: 
 
-singularity exec CpHMD.sif gmx pdb2gmx -f ./HEWL.pdb -p HEWL.top -o HEWL.gro -ignh -renum -ter
+singularity exec CpHMD.sif gmx pdb2gmx -f ./HEWL_CpHMD.pdb -p HEWL.top -o HEWL.gro -ignh -renum -ter
 ```
 
 The program will ask you to select the force field to be used, which should be the first option (1) since the CpHMD compatible FF is present in the folder. 
