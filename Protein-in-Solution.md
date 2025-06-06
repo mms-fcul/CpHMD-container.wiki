@@ -11,9 +11,11 @@ The system used for this tutorial will be the hen egg lysozyme (HEWL) with the P
 3. [CpHMD simulation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-simulation)
 3. CpHMD Analysis
 
+<details>
+<summary><h2>Super advanced cheat sheet to run </h2>
+</summary>
 
-## Super advanced cheat sheet to run 
--first section
+- First section
 1. Get and clean pdb
 2. pdb2cphmd | singularity run --app pdb2cphmd CpHMD.sif -p <protein>.pdb -f <force-field> -r <residues to titrate>
 3. Gmx pdb2gmx  | singularity exec CpHMD.sif gmx pdb2gmx -f ./<protein>_CpHMD.pdb -p <protein>.top -o <protein>.gro -ignh -renum -ter
@@ -22,11 +24,12 @@ The system used for this tutorial will be the hen egg lysozyme (HEWL) with the P
 7. Gmx Make_ndx | singularity exec CpHMD.sif gmx make_ndx -f <protein>_solv.gro -o index.ndx
 8. Minim + init
 
-- second section
+- Second section
 9. Cphmd settings preparation
 10. Make sites test
 11. run CpHMD | singularity exec --nv --bind $HOME CpHMD.sif /CpHMD/scripts/CpHMD.sh CpHMD-basic.settings
 12. Analysis
+</details>
 
 <img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]
 <div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation]]</div>
