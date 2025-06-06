@@ -5,7 +5,7 @@ The system used for this tutorial will be the hen egg lysozyme (HEWL) with the P
 ### The main topics of this tutorial are as follows: 
 1. [System building, minimization, and initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#system-building-minimization-and-initialization)
    1. [Protein Preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation)
-   2. pdb2gmx, box creation, solvation, and neutralization. 
+   2. [pdb2gmx, box creation, solvation, and neutralization.](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-System-Construction)
    3. Index creation
    4. Minimization and Initialization 
 2. CpHMD settings and simulation
