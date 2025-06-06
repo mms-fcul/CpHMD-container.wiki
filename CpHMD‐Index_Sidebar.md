@@ -3,6 +3,7 @@
  <summary>[[CpHMD: basics|How does CpHMD work]]</summary>
 
 * [[Supported Residues per Force Field|Supported Residues per Force Field]]
+* [[CpHMD settings documentation|CpHMD settings documentation]]
 </details>
 
 <details>
