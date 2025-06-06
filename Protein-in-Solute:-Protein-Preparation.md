@@ -15,7 +15,7 @@ After having the container ready in your folder, the next step is to obtain the 
 
 
 >[!warning]
->For protein with termini uncapped (N-ter and C-ter exposed), the current code is restricted to have them $${\color{red}always titrating}$$, hence they need to be treated so they are titrating.  
+>For protein with termini uncapped (N-ter and C-ter exposed), the current code is restricted to have them <ins>**always titrating**</ins>, hence they need to be treated so they are titrating.  
 >
 > The C-termini need to have any O2; OXT ;OT2 atoms removed from the starting pdb. These will be created in the pdb2gmx step with the correct CpHMD termini block. 
 
@@ -32,19 +32,17 @@ singularity run --app pdb2cphmd CpHMD.sif [-h for help] -p <pdb file> \
 
 in this tutorial we used: 
 
-singularity run --app pdb2cphmd CpHMD.sif -p HEWL.pdb -f GROMOS -r ASP
+singularity run --app pdb2cphmd CpHMD.sif -p HEWL.pdb -f GROMOS -r ASP GLU LYS TYR HIS
 ```
 
 This bash script will run over your starting pdb structure and change the given amino acid names into their CpHMD compatible forms. This script will output a file named after your initial file with the suffix "_CpHMD.pdb".
 
 Additionally, the script will copy the chosen force field from the container into your base directory. This will enable the future treatment of the molecules with the CpHMD compatible force field.
 
-Note
-
-Any user modified/created residue on the pdb, will not be present in the force field.
-
-To add a custom residue/molecule to the CpHMD simulation, one must implement that residue block into the force field created from the pdb2cphmd app.
+>[!Note]
+>Any user modified/created residue on the pdb, will not be present in the force field.
+>To add a custom residue/molecule to the CpHMD simulation, one must implement that residue block into the force field created from the pdb2cphmd app.
 
 
-<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]
-<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation]]</div>
+<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution]]
+<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-System-Construction]]</div>
