@@ -44,7 +44,8 @@ Secondly, you should define the residues in your structure that should be titrat
 >If, perchance, you have custom residues that end in a number, the all flag may raise problems.
 --------------------------------------
 
-The following settings are the ones determinants for the program to find your simulation files and run the production. These should be updated with the user specific pathways to correctly reference the topology, gro, and index files. Considering the provided tutorial folder layout, they should be:
+The following settings define the location of your simulation files to run the production. 
+These should be updated with the user-specific pathways to correctly reference the topology, gro, and index files. Considering the provided tutorial folder layout, they should be:
 
 - TOPin="../boxmin/HEWL.top"          
 - GROin="../boxmin/init2.gro"
