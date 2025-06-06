@@ -51,6 +51,8 @@ The following settings are the ones determinants for the program to find your si
 - NDXin="../boxmin/index.ndx"
 - CpHcontainer="../boxmin/CpHMD.sif"
 
+----------------------------------------------------
+
 ### ii. mdp section
 
 The following section is the definition of your .mdp file for the MD simulations. It is possible to note that every line of this section starts with "\#mdp\#", which is a section required flag for the program to identify the lines and create a .mdp file for production. 
@@ -59,3 +61,7 @@ In this region, you should set all your system-specific parameters, which will n
 
 >[!Caution]
 > Please remember that this section should be changed depending on the force field chosen and tailored to your needs. 
+
+
+<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation,-Minimization,-and-Initialization]]
+<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-analysis]]</div>
