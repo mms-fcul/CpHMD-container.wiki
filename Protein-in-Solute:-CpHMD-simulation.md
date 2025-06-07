@@ -20,6 +20,6 @@ Upon running the command, all the steps performed in the CpHMD production run wi
 
 When debugging possible errors, in the running directory, you will have available the CpHMD-run_$$ folder, where all the files generated from the run are. Debugging CpHMD is quite complex, and it depends on the origin of the error, whether it was an MD error or a PB/MC error. Most times we have outputted an error message explaining what went wrong. 
 
-
+--------------------------------------------------------
 <img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-settings]]
 <div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-analysis]]</div>
