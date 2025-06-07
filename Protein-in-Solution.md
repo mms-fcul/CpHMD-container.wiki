@@ -1,6 +1,7 @@
-This tutorial will explain how to use the CpHMD container to perform simulations with stochastic-CpHMD on a simple protein in water. We will perform this tutorial with the GROMOS force field using only regular, already parameterized amino acids. 
+This tutorial will explain how to use the CpHMD container to perform simulations with stochastic-CpHMD on a <ins>simple protein in water</ins>. We will perform this tutorial with the GROMOS force field using only regular, already parameterized amino acids. 
 
-The system used for this tutorial will be the hen egg lysozyme (HEWL) with the PDBid: 3lzt. Since no custom molecules will be required, the tutorial will outline all the steps necessary for a basic user to perform CpHMD simulations.
+The system used for this tutorial will be hen egg lysozyme (HEWL) with the PDBid: 3lzt. 
+Since no custom molecules will be required, the tutorial will outline all the steps necessary for a basic user to perform CpHMD simulations.
 
 ### The main topics of this tutorial are as follows: 
 1. [System building, minimization, and initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#system-building-minimization-and-initialization)
