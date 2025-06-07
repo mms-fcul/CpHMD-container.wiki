@@ -18,6 +18,5 @@
 4. [[Protein w/ solute as include|Protein w/ solute as include]]
 ### General Information ###
 * [[System Preparation|System Preparation]]
-* [[Editing the CpHMD.settings to your taste|Editing the CpHMD.settings to your taste]]
 * [[Running and debugging your simulations|Running and debugging your simulations]]
 * [[Analysing your simulations|Analysing your simulations]]
