@@ -13,7 +13,7 @@ In this tutorial we will always use the GROMACS provided within the container:
 ```
 singularity exec CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p <output-name>.top -o <output-name>.gro -ignh -renum -ter
 
-Used in the tutorial: 
+<ins>Used in the tutorial: </ins>
 
 singularity exec CpHMD.sif gmx pdb2gmx -f ./HEWL_CpHMD.pdb -p HEWL.top -o HEWL.gro -ignh -renum -ter
 ```
