@@ -22,7 +22,11 @@ The specific groups present in your system can be tailored by the user, with the
 
 ## 2. Minimization and Initialization
 
-These two steps were combined since they will not be explored in depth for this tutorial. Details on the setup of minimization and initialization of a protein system can be found in regular MD tutorials. The .mdp files for minimization and initialization will be provided in the Protein in solution tutorial folder, but no details on how to build them will be given here. 
+These two steps were combined since they will not be explored in depth for this tutorial. 
+
+Details on the setup of minimization and initialization of a protein system can be found in regular MD tutorials. 
+
+The .mdp files for minimization and initialization will be provided in the Protein in Solution tutorial folder, but no details on how to build them will be given here. 
 
 In the tutorial, both the minimization (01_min.sh script) and initialization (02_init.sh script) were run with GROMACS within the container.
 
