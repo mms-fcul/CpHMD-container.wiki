@@ -13,12 +13,13 @@ In this tutorial we will always use the GROMACS provided within the container:
 ```
 singularity exec CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p <output-name>.top -o <output-name>.gro -ignh -renum -ter
 
-<ins>Used in the tutorial: </ins>
+Used in the tutorial:
 
 singularity exec CpHMD.sif gmx pdb2gmx -f ./HEWL_CpHMD.pdb -p HEWL.top -o HEWL.gro -ignh -renum -ter
 ```
 
 The program will ask you to select the force field to be used, which should be the first option (1) since the CpHMD compatible FF is present in the folder. 
+
 Alternatively, you could provide the force field to use with the -ff command, giving the specific force field folder name, G54a7pH for GROMOS, CHARMM36pH for CHARMM36, and Amber14SBpH for AMBER.
 
 Then you will select both the water type and the termini of your system.
