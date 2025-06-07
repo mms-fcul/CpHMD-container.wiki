@@ -32,6 +32,13 @@ Firstly, to construct this line, you need to define whether your termini are tit
 
 Secondly, you should define the residues in your structure that should be titrating. This can be done either through a <ins>string of residue numbers</ins> or through the flag <ins><b>all</b></ins>. 
 
+>[!caution]
+>The <ins><b>all</b></ins> flag will check your structure file for all residue names ending with a number (AS4, HI2, TY0 ...) and will consider them as titratable. 
+>It implies that only the CpHMD titratable amino acids end in a number due to their tautomers.
+>
+>If, perchance, you have custom residues that end in a number, the <ins><b>all</b></ins> flag may raise problems.
+
+
 >[!tip]
 >To confirm that the sites line given by the user is correct, we provide a container app to write the .sites file as it will be used by CpHMD
 > This can be done via the command: 
@@ -40,11 +47,7 @@ Secondly, you should define the residues in your structure that should be titrat
 >singularity run --app make-sites CpHMD.sif <CpHMD.settings file>
 >```
 
->[!caution]
->This flag will check your structure file for all residue names ending with a number and will consider them as titratable. 
->It implies that only the CpHMD titratable amino acids end in a number due to their tautomers.
->
->If, perchance, you have custom residues that end in a number, the all flag may raise problems.
+
 --------------------------------------
 
 The following settings define the location of your simulation files to run the production. 
