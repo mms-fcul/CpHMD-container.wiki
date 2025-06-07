@@ -69,6 +69,23 @@ In this region, you should set all your system-specific parameters, which will n
 >[!Caution]
 > Please remember that this section should be changed depending on the force field chosen and tailored to your needs. 
 
+----------------------------------------------------
 
+### iii. fixgro section (optional, not used in single molecule systems)
+
+The .settings file ends with the fixgro section, which contains the inputs for a tool created by António Baptista to correct PBC artifacts on multiple solute systems. One may note that this section is recognized by the workflow with the "\#fixgro\#" at the line start
+
+Often, the structure files saved from the MD steps may contain PBC artifacts that separate solute molecules across the periodic images. This becomes a problem when entering the PB/MC cycle since PB calculations need a whole system without these artifacts. 
+
+>[!Note]
+>Since this tutorial is a single solute (our protein) we do not need to edit or even have the commands for the fixgro program.
+
+
+The following section is the definition of your .mdp file for the MD simulations. It is possible to note that every line of this section starts with "\#mdp\#", which is a section required flag for the program to identify the lines and create a .mdp file for production. 
+
+In this region, you should set all your system-specific parameters, which will not be discussed in this tutorial since they are within the scope of regular MD parameters. 
+
+>[!Caution]
+> Please remember that this section should be changed depending on the force field chosen and tailored to your needs. 
 <img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation,-Minimization,-and-Initialization]]
 <div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-simulation]]</div>
