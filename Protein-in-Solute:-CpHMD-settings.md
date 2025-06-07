@@ -37,7 +37,7 @@ Secondly, you should define the residues in your structure that should be titrat
 > This can be done via the command: 
 > 
 >```
->
+>singularity run --app make-sites CpHMD.sif <CpHMD.settings file>
 >```
 
 >[!caution]
