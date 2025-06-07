@@ -14,7 +14,7 @@ As of now, CpHMD has been containerized for global usage and within the containe
 
 # **Wiki Index**
 
-## CpHMD Basics
+### CpHMD Basics
 
 - CpHMD workflow
 - [CpHMD settings documentation](https://github.com/mms-fcul/CpHMD-container/wiki/CpHMD-settings-documentation)
@@ -22,7 +22,7 @@ As of now, CpHMD has been containerized for global usage and within the containe
 - [How to add a new molecule to CpHMD](https://github.com/mms-fcul/CpHMD-container/wiki/Add-new-molecule-to-CpHMD)
 - [How to parameterize a new titratable molecule](https://github.com/mms-fcul/CpHMD-container/wiki/how-to-parameterize-new-titratable-molecule)
 
-## CpHMD tutorials
+### CpHMD tutorials
 
 - [CpHMD: Protein in Solution](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution)
 - [CpHMD: Protein+Membrane system](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane)
