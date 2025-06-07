@@ -5,7 +5,7 @@ For the sake of simplicity, in this tutorial we will use the most basic setup fo
 
 ## 1. Preparing the .settings file
 
-This is the major step in succeeding on running CpHMD. All the details and information of the simulation are contained within this single file that is treated by our program. 
+This is the major step in succeeding on running CpHMD. All the details and information of the simulation are contained within this single file that is treated by the program. 
 
 >[!tip]
 > If you are interested in knowing more of all the possible flags of CpHMD, please visit its guide file in [CpHMD settings](https://github.com/mms-fcul/CpHMD-container/wiki/CpHMD-settings-documentation)
