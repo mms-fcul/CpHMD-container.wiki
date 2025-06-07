@@ -4,7 +4,11 @@ With all these files we are ready to proceed from a simple amino acid chain stru
 
 ## 1. Run pdb2gmx to obtain a topology of your system.
 
-The first big step of a simulation setup is always to obtain a topology for our structure. In our case we will use the GROMACS tool pdb2gmx. The user can perform this command on his own compilation of GROMACS or, if preferred, can use the GROMACS 2024.3 provided within the container without the need to install any other software! In this tutorial we will always use the GROMACS provided within the container: 
+The first big step of a simulation setup is always to obtain a topology for our structure. 
+
+In our case, we will use the GROMACS tool pdb2gmx. The user can perform this command on their compilation of GROMACS or, if preferred, can use the GROMACS 2024.3 provided within the container without needing to install any other software! 
+
+In this tutorial we will always use the GROMACS provided within the container: 
 
 ```
 singularity exec CpHMD.sif gmx pdb2gmx -f ./<your pdb file.pdb> -p <output-name>.top -o <output-name>.gro -ignh -renum -ter
