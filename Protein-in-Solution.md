@@ -3,6 +3,12 @@ This tutorial will explain how to use the CpHMD container to perform simulations
 The system used for this tutorial will be hen egg lysozyme (HEWL) with the PDBid: 3lzt. 
 Since no custom molecules will be required, the tutorial will outline all the steps necessary for a basic user to perform CpHMD simulations.
 
+To get all tutorial files from the container into your directory use:
+```
+singularity run --app get-tutorials CpHMD.sif
+```
+
+
 ### The main topics of this tutorial are as follows: 
 1. System building, minimization, and initialization
    1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation)
