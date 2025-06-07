@@ -1,9 +1,12 @@
 ## **Wiki Index Guide**
 <details>
- <summary>[[CpHMD: basics|How does CpHMD work]]</summary>
+ <summary><h3>CpHMD: basics</h3></summary>
 
-* [[Supported Residues per Force Field|Supported Residues per Force Field]]
+* [[CpHMD workflow|CpHMD workflow]]
 * [[CpHMD settings documentation|CpHMD settings documentation]]
+* [[Supported Residues per Force Field|Supported Residues per Force Field]]
+* [[How to add a new molecule to CpHMD|How to add a new molecule to CpHMD]]
+* [[How to parameterize a new titratable molecule|How to parameterize a new titratable molecule]]
 </details>
 
 <details>
