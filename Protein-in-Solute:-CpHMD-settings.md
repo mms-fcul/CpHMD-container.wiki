@@ -21,7 +21,8 @@ The first section is where you define the general settings to run the production
 Only the lines that require caution will be highlighted in here, since the other lines have a small description in the file and are quite easy to understand. 
 
 --------------------------------------
-- sites="all 1N 129C" - defines the residues that are titrating. It is arguably one of the most important flags of the .settings file!
+>[!Important]
+> - sites="all 1N 129C" - defines the residues that are titrating. It is arguably <ins><b>one of the most important flags of the .settings file!</ins></b>
 
 The site's definition will dictate which residues will be considered as titratable. Even if you changed them to the CpHMD compliant name, they may not be titrating if you don't include them in this list. 
 
