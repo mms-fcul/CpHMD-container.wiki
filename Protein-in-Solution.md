@@ -4,7 +4,7 @@ The system used for this tutorial will be hen egg lysozyme (HEWL) with the PDBid
 Since no custom molecules will be required, the tutorial will outline all the steps necessary for a basic user to perform CpHMD simulations.
 
 ### The main topics of this tutorial are as follows: 
-1. [System building, minimization, and initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane#system-building-minimization-and-initialization)
+1. System building, minimization, and initialization
    1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation)
    2. [System construction](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-System-Construction)
    3. [Index creation, Minimization and Initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation,-Minimization,-and-Initialization)
