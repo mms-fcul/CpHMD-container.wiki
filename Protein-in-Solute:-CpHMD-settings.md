@@ -1,7 +1,7 @@
 With a completely minimized and initialized system, we are now in a position to perform CpHMD simulations! 
 It is advisable to use a separated folder for the CpHMD production to avoid unnecessary clutter.
 
-For the sake of simplicity, in this tutorial we will use the most basic setup for CpHMD. Therefore in the CpHMD production folder you should have the CpHMD-basic.settings file present in the templates of this repository.
+For the sake of simplicity, in this tutorial we will use the most basic setup for CpHMD. Therefore in the CpHMD production folder you should have the CpHMD-basic.settings file present in the [templates of this repository](https://github.com/mms-fcul/CpHMD-container/tree/main/template).
 
 ## 1. Preparing the .settings file
 
