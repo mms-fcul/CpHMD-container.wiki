@@ -1,4 +1,6 @@
-Completing the previous step, you should now have a protein structure with CpHMD compliant naming, and the required force field files (the FF folder, residuetypes.dat, and specbond.dat). With all these files we are ready to evolve from a simple amino acid chain structure to a full system simulation box. 
+Completing the previous step, you should now have a protein structure with CpHMD compliant naming, and the required force field files (the FF folder, residuetypes.dat, and specbond.dat). 
+
+With all these files we are ready to proceed from a simple amino acid chain structure to a full system simulation box. 
 
 ## 1. Run pdb2gmx to obtain a topology of your system.
 
