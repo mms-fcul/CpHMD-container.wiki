@@ -1,5 +1,6 @@
-In this step, we will describe how to produce a structure system that is CpHMD compliant. We will use as starting basis the HEWL protein from PDBid: 3lzt and detail how to ensure the system is ready for CpHMD production. Files following this tutorial will be shared in the base code of this git in <<<insert link>>> 
+In this step, we will describe how to produce a structure system that is CpHMD compliant. 
 
+We will use as a starting basis the HEWL protein from PDBid: 3lzt and detail how to ensure the system is ready for CpHMD production. 
 
 ## 1. Getting the CpHMD container into your directory
 
@@ -11,7 +12,11 @@ wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.
 
 ## 2. Obtaining the pdb and preparing the system.
 
-After having the container ready in your folder, the next step is to obtain the protein structure into your folder in the form of a .pdb. Sometimes, these structures come with other unrelated molecules/features, so it is *required that you strip your pdb of these non-parameterized molecules (water, solutes, solvents) and clean up possible anisotropies*. The resulting file (HEWL.pdb) should be a clean protein structure only containing its amino acid structure.
+After having the container ready in your folder, the next step is to obtain the protein structure into your folder in the form of a .pdb 
+
+Sometimes, these structures come with other unrelated molecules/features, so it is <ins><b>required that you strip your pdb of these non-parameterized molecules (water, solutes, solvents) and clean up possible anisotropies</ins></b>. 
+
+The resulting file (HEWL.pdb) should be a clean protein structure only containing its amino acid structure.
 
 
 >[!warning]
@@ -21,7 +26,10 @@ After having the container ready in your folder, the next step is to obtain the 
 
 
 With this clean pdb (HEWL.pdb), the next step to perform is to convert the amino acids from their regular naming into the CpHMD compliant naming. 
-This is mainly due to CpHMD including tautomers for each state of the titratable amino acids, in example, an aspartic acid instead of being called ASP as regular force fields, it retains the first two letters and the third is the tautomer numbering, making the array AS0, AS1, AS2, AS3 and AS4. There are 4 different states with positions to protonate a carboxylic acid (AS0-3) and one state with no protonation (AS4).
+
+CpHMD includes tautomers for each each state of the titratable amino acids, for example, an aspartic acid instead of being called ASP as regular force fields, it retains the first two letters and the third is the tautomer numbering, making the array AS0, AS1, AS2, AS3 and AS4. 
+
+This comes from the titratable carboxylic acid of the side chain having 4 different positions where protonation can occur (2 per each Oxygen atom with hydrogen facing forward or backward - AS0-3) and one state with no protonation (AS4).
 
 To prepare your pdb, the container already has an app that reads your pdb file and exchanges the amino acids of your choice to the CpHMD nomenclature. This tool is called pdb2cphmd and can be called like so:
 
