@@ -26,7 +26,7 @@ Then you will select both the water type and the termini of your system.
 
 >[!Important]
 >If your protein system has uncapped termini, you need to take note of what option to give on the termini construction.
->If protein termini are uncapped: When pdb2gmx asks for the termini residue you should select the option CpH+(3) for the N-termini and CpH-(4) for the C-termini.
+>If protein termini are uncapped: When pdb2gmx asks for the termini residue you should select the option CpH+ (3) for the N-termini and CpH- (4) for the C-termini.
 >
 >If the protein termini are capped: You won't need to treat these residues, hence when asked for the termini construction select None.
 
