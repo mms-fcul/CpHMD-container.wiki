@@ -2,7 +2,6 @@ This tutorial will guide the user on the necessary steps to perform a CpHMD simu
 
 For this system we will be running the B-glucosidase (Bglu) protein with its inhibitor PNW (PDB id: 3ai0) in the GROMOS force field. The workflow highlighted in this tutorial can be transcribed into other force fields.
 
-
 To get all tutorial files from the container into your directory use:
 ```
 singularity run --app get-tutorials CpHMD.sif
