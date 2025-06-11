@@ -42,5 +42,5 @@ If all went well with the simulation, the program will output to the current fol
 - <system name>_CpHMD.info file, where you can find the time spent on each of the steps at each cycle performed on your simulation.
 
 --------------------------------------------------------
-<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-settings]]
-<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-analysis]]</div>
+<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-CpHMD-settings]]
+<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-CpHMD-analysis]]</div>
