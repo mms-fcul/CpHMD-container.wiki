@@ -26,5 +26,5 @@ As of now, CpHMD has been containerized for global usage and within the containe
 
 - [CpHMD: Protein in Solution](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution)
 - [CpHMD: Protein+Membrane system](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-membrane)
-- [CpHMD: Protein+Solute as include](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with--solute-as-include)
+- [CpHMD: Protein+Solute as include](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-with-solute-as-include)
 - [CpHMD: Protein+Solute in the FF]()
