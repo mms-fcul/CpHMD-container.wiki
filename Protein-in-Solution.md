@@ -12,10 +12,10 @@ singularity run --app get-tutorials CpHMD.sif
 ### The main topics of this tutorial are as follows: 
 1. System building, minimization, and initialization
    1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-Protein-Preparation)
-   2. [System construction](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-System-Construction)
-   3. [Index creation, Minimization and Initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation,-Minimization,-and-Initialization)
-2. [CpHMD settings editing](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-settings)
-3. [CpHMD simulation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-simulation)
+   2. [System construction](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-System-Construction)
+   3. [Index creation, Minimization and Initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-Index-Creation,-Minimization,-and-Initialization)
+2. [CpHMD settings editing](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-CpHMD-settings)
+3. [CpHMD simulation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-CpHMD-simulation)
 3. CpHMD Analysis
 
 <details>
