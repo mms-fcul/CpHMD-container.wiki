@@ -11,7 +11,7 @@ singularity run --app get-tutorials CpHMD.sif
 
 ### The main topics of this tutorial are as follows: 
 1. System building, minimization, and initialization
-   1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation)
+   1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-Protein-Preparation)
    2. [System construction](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-System-Construction)
    3. [Index creation, Minimization and Initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation,-Minimization,-and-Initialization)
 2. [CpHMD settings editing](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-settings)
@@ -39,4 +39,4 @@ singularity run --app get-tutorials CpHMD.sif
 </details>
 
 <img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/]]
-<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Protein-Preparation]]</div>
+<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-Protein-Preparation]]</div>
