@@ -12,9 +12,15 @@ The first step of the CpHMD workflow is naturally getting the container from the
 wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.sif
 ```
 
-## 2. Obtaining the pdb and preparing the system.
+## 2. Obtaining the system pdb and cleaning the protein.
 
 After having the container ready in your folder, the next step is to obtain the protein structure into your folder in the form of a .pdb 
+
+For the purpose 
+
+If your starting structure already has your solute within the protein 
+
+
 
 Sometimes, these structures come with other unrelated molecules/features, so it is <ins><b>required that you strip your pdb of these non-parameterized molecules (water, solutes, solvents) and clean up possible anisotropies</ins></b>. 
 
