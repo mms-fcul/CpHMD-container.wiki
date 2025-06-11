@@ -81,5 +81,5 @@ Often, the structure files saved from the MD steps may contain PBC artifacts tha
 >Since this tutorial is a single solute (our protein) we do not need to edit or even have the commands for the fixgro program.
 
 ----------------------------------------------------
-<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-Index-Creation,-Minimization,-and-Initialization]]
-<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solute:-CpHMD-simulation]]</div>
+<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-Index-Creation,-Minimization,-and-Initialization]]
+<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-CpHMD-simulation]]</div>
