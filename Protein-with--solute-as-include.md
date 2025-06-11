@@ -9,7 +9,7 @@ singularity run --app get-tutorials CpHMD.sif
 
 ### The main topics of this tutorial are as follows: 
 1. System building, minimization, and initialization
-   1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-w-solu-itp:-Protein-Preparation)
+   1. [Protein preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-w-Solute:-Protein-Preparation)
    2. [Solute preparation](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-w-solu-itp:-Solute-Preparation)
    3. [System construction](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-w-solu-itp:-System-Construction)
    4. [Index creation, Minimization and Initialization](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-w-solu-itp:-Index-Creation,-Minimization,-and-Initialization)
