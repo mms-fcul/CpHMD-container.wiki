@@ -1,7 +1,7 @@
 >[!caution]
 > When using PME to treat long-range electrostatics, it is required for the system to be near neutrality!
 > 
-> We will detail a recommended approach in the [Section 2](https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-CpHMD-simulation#2-recommended-system-neutralization-protocol) 
+> We will detail a recommended approach in the [[Section 2|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-in-Solution:-CpHMD-simulation#2-recommended-system-neutralization-protocol]]
 
 ## 1. How to run the simulation
 
