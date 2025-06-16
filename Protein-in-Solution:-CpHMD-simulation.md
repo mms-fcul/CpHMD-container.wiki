@@ -1,3 +1,10 @@
+>[!caution]
+> When using PME to treat long-range electrostatics, it is required for the system to be near neutrality!
+> 
+> We will detail a recommended approach in the section 2 
+
+## 1. How to run the simulation
+
 When all the settings within the .settings file are verified and confirmed, you are set to run CpHMD simulations. 
 
 The program will perform several cycles in the following logic:
@@ -27,6 +34,25 @@ If one prefers to keep everything contained in the same folder, it is as simple 
 ```
 singularity exec --nv --bind $HOME ../boxmin/CpHMD.sif  /CpHMD/scripts/CpHMD.sh CpHMD-basic.settings 
 ```
+
+## 2. Recommended system neutralization protocol.
+
+>[!Important]
+> When running simulations using PME long-range treatment, this step is crucial for the health of your simulations!!
+
+System neutrality is required for the PME treatment of long-range interactions. Currently, GROMACS overcomes this requirement by tacking the residual charge of the system and spreading it through the system box. This approach is correct when the charge to spread through the system is kept low, therefore the user should aim at the lowest possible total charge of the system. 
+
+This, however, becomes a large problem for CpHMD simulations where the titratable molecules of our system are changing their protonation state. Depending on the pH value inputted on the system, there could be one total system charge, while at a different pH, a completely different charge may be present. 
+
+The steps we advise to ensure that the CpHMD simulations are within acceptable system charges are: 
+
+1. Run a small (5 ns) CpHMD simulation of your system. This is a pre-run to determine the base charge of your system.
+2. After finding the correct system charge at the pH value you are interested in, correct the ions of your system with a tool like gmx genion. 
+3. If the starting charge of your system was too large, it is advisable to re-run the first step to ensure you are near neutrality. 
+
+When the user is confident that the system will not diverge too much from neutrality (within +/-4 charge), it is safe to run your simulations with PME. 
+
+## 3. CpHMD outputs
 
 Upon running the command, all the steps performed in the CpHMD production run will be outputted to the terminal; it is advised to redirect this output to a file at the user's discretion. If any error arises, usually it is verbally outputted and the simulation is stopped. 
 
