@@ -16,26 +16,16 @@ wget https://github.com/mms-fcul/CpHMD-container/releases/latest/download/CpHMD.
 
 After having the container ready in your folder, the next step is to obtain the protein structure into your folder in the form of a .pdb 
 
-For the purpose 
-
-If your starting structure already has your solute within the protein 
-
-
-
-Sometimes, these structures come with other unrelated molecules/features, so it is <ins><b>required that you strip your pdb of these non-parameterized molecules (water, solutes, solvents) and clean up possible anisotropies</ins></b>. 
-
-The resulting file (HEWL.pdb) should be a clean protein structure only containing its amino acid structure.
-
+In this tutorial, we will be working on the Beta-glucosidase structure with the PNW inhibitor structure (PDB id: 3ai0). The first step is to open this pdb in your preferred editor and save a first clean pdb with only the Bglu protein (Bglu-start.pdb) and a second clead pdb with only the Inhibitor molecule PNW (PNW.pdb). 
 
 >[!warning]
 >For protein with termini uncapped (N-ter and C-ter exposed), the current code is restricted to have them <ins>**always titrating**</ins>, hence they need to be treated so they are titrating.  
 >
 > The C-termini need to have any O2; OXT ;OT2 atoms removed from the starting pdb. These will be created in the pdb2gmx step with the correct CpHMD termini block. 
 
+In this first step, we will be focusing on the protein alone. We will need to convert the amino acids from their regular names into the CpHMD compliant names. 
 
-With this clean pdb (HEWL.pdb), the next step to perform is to convert the amino acids from their regular naming into the CpHMD compliant naming. 
-
-CpHMD includes tautomers for each each state of the titratable amino acids, for example, an aspartic acid instead of being called ASP as regular force fields, it retains the first two letters and the third is the tautomer numbering, making the array AS0, AS1, AS2, AS3 and AS4. 
+CpHMD includes tautomers for each state of the titratable amino acids, for example, an aspartic acid instead of being called ASP as regular force fields, it retains the first two letters and the third is the tautomer numbering, making the array AS0, AS1, AS2, AS3 and AS4. 
 
 This comes from the titratable carboxylic acid of the side chain having 4 different positions where protonation can occur (2 per each Oxygen atom with hydrogen facing forward or backward - AS0-3) and one state with no protonation (AS4).
 
@@ -43,12 +33,12 @@ To prepare your pdb, the container already has an app that reads your pdb file a
 
 ```
 singularity run --app pdb2cphmd CpHMD.sif [-h for help] -p <pdb file> \
--f <force-field (G54a7pH;CHARMM36pH;Amber14SBpH)> \
+-f <force-field (GROMOS;CHARMM;Amber)> \
 -r  <residue names to change for CpHMD - ASP GLU HIS, etc>
 
 in this tutorial we used: 
 
-singularity run --app pdb2cphmd CpHMD.sif -p HEWL.pdb -f GROMOS -r ASP GLU LYS TYR HIS
+singularity run --app pdb2cphmd CpHMD.sif -p Bglu-start.pdb -f GROMOS -r ASP GLU LYS TYR HIS
 ```
 
 This bash script will run over your starting pdb structure and change the given amino acid names into their CpHMD compatible form. This script will output a file named after your initial file with the suffix "_CpHMD.pdb".
