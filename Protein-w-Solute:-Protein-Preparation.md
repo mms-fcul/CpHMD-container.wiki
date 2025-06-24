@@ -1,4 +1,4 @@
-The first step of every CpHMD preparation is fairly similar with the one from a simple and lies in the preparation of the protein we are going to simulate. 
+The first step of every CpHMD preparation is fairly similar with the one from a simple protein in solution. Most of the complexity of CpHMD running lies in the preparation of the protein we are going to simulate. 
 
 In this tutorial, we will be starting from the structure of a beta glucosidade (Bglu) with an inhibitor (PNW) from the PDB id: 3ai0.
 
