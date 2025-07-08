@@ -63,9 +63,10 @@ singularity run --app add-mol-db CpHMD.sif \
 -i ./G54a7pH.ff/PNW.itp \
 -r PNW 
 
+```
+
+This app will produce a radii/charges-to-add-on-database.siz/crg containing the parameters for the PNW. In case the new molecule is not already contained within the database files, these two files must be merged with each database, respectively. For the case of PNW, this molecule is already in the standard database, therefore, merging the files is not required. 
 
 
-
-If the user wishes, th
-
-
+<img align="left" height="30" src="https://i.imgur.com/fPSHwV7.png">[[Previous Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-w-Solute:-Protein-Preparation]]
+<div align="right"><img align="right" height="30" src="https://i.imgur.com/6yFVJuJ.png">[[Next Step|https://github.com/mms-fcul/CpHMD-container/wiki/Protein-w-Solute:-System-Preparation]]</div>
