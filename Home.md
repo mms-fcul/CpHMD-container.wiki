@@ -14,6 +14,8 @@ As of now, CpHMD has been containerized for global usage and within the containe
 
 # **Wiki Index**
 
+* [CpHMD-container apps](https://github.com/mms-fcul/CpHMD-container/wiki/CpHMD-container-apps)
+
 ### CpHMD Basics
 
 - CpHMD workflow
