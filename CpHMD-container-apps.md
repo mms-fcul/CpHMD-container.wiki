@@ -20,7 +20,7 @@ The <u>_**pdb2cphmd**_</u> app is a command that converts the user's PDB file fr
 
 In CpHMD, the regular amino acids have been parameterized with all possible **protonation tautomers**, which are tested for the highest probability state in the PB/MC cycle. To recognize all tautomers, the titratable amino acids are named with two characters followed by a tautomer number, ex: ASP becomes AS0-4 for all 5 tautomers in aspartic acid, 4 hydrogen possible positions (AS0-3), and a deprotonated aspartic acid (AS4). Such modification is necessary to set the residues as titratable for the CpHMD framework, since only by changing their naming can they be titrated. 
 
-<u>_**The user can run this app using: **_</u>
+<u>_**The user can run this app using:**_</u>
 
 ```
 singularity run --app pdb2cphmd CpHMD.sif  [-h for help] -p <[pdb file]> -f <[force-field (G54a7pH;CHARMM36pH;AMBER14SBpH)]> -r <[residue names to change for CpHMD - ASP GLU HIS, etc]>
