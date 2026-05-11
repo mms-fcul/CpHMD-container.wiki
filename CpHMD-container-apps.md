@@ -16,16 +16,25 @@ The CpHMD-container has been packaged with several container applications, which
 -----------------------------------------------------------------
 ## pdb2cphmd
 
-The <u>_**pdb2cphmd**_</u> app is a command that converts the user's PDB file from a regular PDB naming scheme into the CpHMD-compliant scheme. In CpHMD, the regular amino acids have been parameterized with all possible protonation tautomers, which are tested for the highest probability state in the PB/MC cycle. To recognize all tautomers, the titratable amino acids are named with two characters followed by a tautomer number, ex: ASP becomes AS0-4 for all 5 tautomers in aspartic acid, 4 hydrogen possible positions (AS0-3), and a deprotonated aspartic acid (AS4). Such modification is necessary to set the residues as titratable for the CpHMD framework, since only by changing their naming can they be titrated. The user can run this app using: 
+The <u>_**pdb2cphmd**_</u> app is a command that converts the user's PDB file from a regular PDB naming scheme into the CpHMD-compliant scheme. 
+
+In CpHMD, the regular amino acids have been parameterized with all possible **protonation tautomers**, which are tested for the highest probability state in the PB/MC cycle. To recognize all tautomers, the titratable amino acids are named with two characters followed by a tautomer number, ex: ASP becomes AS0-4 for all 5 tautomers in aspartic acid, 4 hydrogen possible positions (AS0-3), and a deprotonated aspartic acid (AS4). Such modification is necessary to set the residues as titratable for the CpHMD framework, since only by changing their naming can they be titrated. 
+
+<u>_**The user can run this app using: **_</u>
 
 ```
-singularity run --app pdb2cphmd CpHMD.sif  [-h for help] -p <[pdb file]> -f <[force-field (G54a7pH;CHARMM36pH;AMBER~14SBpH)]> -r <[residue names to change for CpHMD - ASP GLU HIS, etc]>
+singularity run --app pdb2cphmd CpHMD.sif  [-h for help] -p <[pdb file]> -f <[force-field (G54a7pH;CHARMM36pH;AMBER14SBpH)]> -r <[residue names to change for CpHMD - ASP GLU HIS, etc]>
 ```
 
 Upon running this app, a series of _**sed**_ commands will be executed, converting the amino acid standard names to their respective most common tautomers at pH~7. 
-ASP and GLU are converted into AS4 and GL4 (deprotonated states), ASPH and GLUH are converted into AS0 and GL0 (protonated states), TYR is converted into TY0 (protonated state), LYS is converted into LY3 (protonated state), HIS, HSP, and HIP are converted into HI2 (protonated state) while HID|HSD and HIE|HSE are converted into their respective tautomers HI0 and HI1, respectively. 
+* ASP and GLU are converted into AS4 and GL4 (deprotonated states);
+* ASPH and GLUH are converted into AS0 and GL0 (protonated states);
+* TYR is converted into TY0 (protonated state);
+* LYS is converted into LY3 (protonated state);
+* HIS, HSP, and HIP are converted into HI2 (protonated state);
+* HID|HSD and HIE|HSE are converted into their respective tautomers HI0 and HI1, respectively. 
 
-An exception is made for cysteines, which are not automatically converted into CpHMD-compliant naming since they can be found in disulfide bonds. A warning is displayed when attempting to change cysteines, prompting the user to confirm that all cysteine residues are reduced. If the user is sure of their state, cysteines can be changed into CpHMD-compliant naming using the residue name "cys-force". 
+An exception is made for **cysteines**, which are not automatically converted into CpHMD-compliant naming since they can be found in disulfide bonds. A warning is displayed when attempting to change cysteines, prompting the user to <u>confirm that all cysteine residues are reduced.</u> If the user is sure of their state, cysteines can be changed into CpHMD-compliant naming using the residue name "cys-force". 
 
 Currently, arginines are not supported for titration in CHARMM and AMBER; therefore, they are removed from the changed residue list.
 
@@ -34,7 +43,7 @@ Currently, arginines are not supported for titration in CHARMM and AMBER; theref
 Often, users may need to edit specific files to add custom molecules of their choice. To achieve this, we provide an app that enables users to extract force fields, Delphi databases, and tautomer files. These files are crucial to edit when extending the CpHMD support to custom molecules, either via _.itp_ or parameterization in the force field. The user can obtain these specific files in their current directory by running the following command:
 
 ```
-singularity run --app extract-(force-fields|tautomers|databases) CpHMD.sif  <[force-field (GROMOS;CHARMM;AMBER)]>
+singularity run --app extract-(force-fields|tautomers|databases) CpHMD.sif  <[force-field (G54a7pH;CHARMM36pH;AMBER14SBpH)]>
 ```
 
 ## add-mol-db
@@ -42,7 +51,7 @@ singularity run --app extract-(force-fields|tautomers|databases) CpHMD.sif  <[fo
 The Delphi program requires charge and radii databases for each residue present in the system, which the user must construct from scratch to support all custom molecules. The \textit{add-mol-db} app is a tool that saves time for the user by automatically building the database block of custom molecules from a given \textit{.itp} file. Building the databases automatically requires all atom types in the new molecule to be defined in the force field files. The charges for the database are copied straight from the .itp file, while the radii for the molecules are converted from the C6--C12/$\epsilon$--$\delta$ Lennard-Jones parameters of each atom type of the molecule. This conversion followed the 2RT~energy rule previously established \cite{teixeira2005}. Running the \textit{add-mol-db} app will output a folder with the databases for the requested molecules:
 
 ```
-singularity run --app add-mol-db CpHMD.sif <[-h for help]> -f <[force-field (GROMOS;CHARMM;AMBER) or custom FF folder]> -i <[molecule itp file]> -r <[name of the molecule to add]> 
+singularity run --app add-mol-db CpHMD.sif <[-h for help]> -f <[force-field (G54a7pH;CHARMM36pH;AMBER14SBpH) or custom FF folder]> -i <[molecule itp file]> -r <[name of the molecule to add]> 
 ```
 
 ## get-settings
